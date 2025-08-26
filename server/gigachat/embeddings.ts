@@ -1,5 +1,7 @@
 import { GigaChatEmbeddings } from 'langchain-gigachat';
-import { httpsAgent } from './agent';
+import { createHttpsAgent } from './agent';
+
+const httpsAgent = createHttpsAgent();
 
 export async function generateEmbeddings(value: string[]) {
   const embeddings = new GigaChatEmbeddings({
